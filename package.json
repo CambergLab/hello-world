@@ -1,0 +1,13 @@
+{
+  "name": "code",
+  "version": "1.0.0",
+  "description": "Hello World project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Hello World! Dev server running on port 3000'",
+    "start": "npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
